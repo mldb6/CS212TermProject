@@ -1,6 +1,7 @@
 import os
 import sys
 
+#This is the AI being sourced
 import openai
 from openai import OpenAI
 
@@ -34,9 +35,8 @@ SYSTEM_PROMPT = (
     "When the user asks for a change, rewrite the whole recipe with the change applied."
 )
 
-# ---------------------------------------------------------------
-# FUNCTIONS
-# ---------------------------------------------------------------
+
+# Functions
 def ask_ai(messages):
     full_messages = [{"role": "system", "content": SYSTEM_PROMPT}] + messages
 
@@ -119,9 +119,7 @@ def recipe_session():
             print("Please enter 1, 2, 3, or 4.")
 
 
-# ---------------------------------------------------------------
-# MAIN PROGRAM
-# ---------------------------------------------------------------
+#Main program
 def main():
     print("                                       Welcome to the AI Recipe Generator!")
 
