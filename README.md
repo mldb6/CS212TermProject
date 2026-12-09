@@ -1,4 +1,5 @@
 Made my Melina Deinum-Buck for CS212 Term Project, 2026. 
+Claude.ai used for debugging and tutoring.
 
 Note from author: This is a school project and not affiliated with OpenRouter or OpenAI. 
 I had originally intended to use Claude's API, but it was not working for me, so I switched to OpenRouter using OpenAI's GPT4 model.
